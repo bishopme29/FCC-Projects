@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<!-- Landing Page -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Product Landing Page</title>
+    <link href="https://fonts.googleapis.com/css?family=Anton%7CBaskervville%7CRaleway&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="home">
+    <!-- Header and Navbar Section -->
+    <header id="header">
+        <div class="first-section">
+            <div class="navbar">
+                <div class="navbar-left">
+                    <img src="https://github.com/bishopme29/HTML/blob/main/bishopLogo.jpg?raw=true" alt="Bishop Logo"
+                        id="header-logo" width="400">
+                </div>
+
+                <div class="navbar-right">
+                    <ul>
+                        <li><a class="header-link" href="../index.html">Home</a></li>
+                        <li><a class="header-link" href="#services">Services</a></li>
+                        <li><a class="header-link" href="./pricingPlan/pricingPlan.html">Pricing</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h1 class="first-title">Web design services we offer</h1>
+        <p class="text">Bishop Creative Design offers powerful digital services: -web design, -branding, and
+            -marketing that align's with your business goals and values.</p>
+        <ul class="service-link">
+            <li class="service-list"><a href="#logoDesign">Logo Design</a></li>
+            <li class="service-list"><a href="#webVideo">Web Video Editing</a></li>
+            <li class="service-list"><a href="#animation">Animation</a></li>
+            <li class="service-list"><a href="#marketing">Social Media Marketing</a></li>
+            <li class="service-list"><a href="#appDesign">App Design</a></li>
+        </ul>
+
+    </section>
+
+    <!-- Logo Design Section -->
+    <section id="logoDesign">
+        <h2 class="title">Logo Design</h2>
+        <img src="https://github.com/bishopme29/HTML/blob/main/bishopLogo.jpg?raw=true" alt="Bishop Logo"
+            class="header-logo" width="400">
+        <br>
+        <p class="logo-text">We design custom logos for your brand to give it a<br>
+            premium look!</p>
+    </section>
+
+    <!-- Video Section -->
+    <section id="webVideo">
+        <h2 class="title">Web Video Editing</h2>
+        <div class="container">
+            <iframe width="560" height="315" src="./videos/violetAndSarah.mp4" frameborder="0"
+                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <form action="https://www.freecodecamp.org/email-submit" id="form">
+
+            <div class="form-left">
+                <input type="text" id="fullName" name="text" placeholder="Full Name" required>
+                <input type="email" id="email" name="email" placeholder="Email address" required>
+                <input type="text" id="question" name="question" placeholder="Ask any questions?" required>
+            </div>
+
+            <div class="form-right">
+                <input type="submit" id="submit" value="Submit" class="submit">
+            </div>
+
+        </form>
+    </footer>
+</body>
+
+</html>

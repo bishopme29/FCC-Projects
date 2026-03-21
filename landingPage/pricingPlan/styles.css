@@ -1,0 +1,138 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header and NavBar */
+header {
+    background-color: #333;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+#header-logo {
+    width: 50%;
+    font-size: 24px;
+    color: #f9faf8;
+    margin: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header-link {
+    font-size: 18px;
+    color: white;
+    padding: 5px;
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar-left,
+.navbar-right {
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Remove bullets from nav list */
+#navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Remove default spacing from list items */
+#navbar li {
+    list-style: none;
+}
+
+.header-link:hover {
+    color: magenta;
+}
+
+/* Pricing Plan Section */
+/* Center main title */
+body {
+    background-color: teal;
+    height: 100vh;
+    margin: 0;
+}
+
+.priceHead {
+    text-align: center;
+    margin-top: 200px;
+    margin-bottom: 50px;
+}
+
+/* Container for cards */
+.pricing-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Individual cards */
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: auto;
+    flex: 0 0 200px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+    background: linear-gradient(to bottom,
+            black 0%,
+            black 25%,
+            gray 25%,
+            gray 100%);
+}
+
+/* Center headings and price text */
+.pricing-card .card-title,
+.pricing-card .price {
+    text-align: center;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.pricing-card .card-title {
+    color: white;
+    margin: 8px 2px;
+    padding: 2px;
+}
+
+/* Align list text to the left */
+.included {
+    text-align: left;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 15px auto;
+    list-style-type: square;
+}
